@@ -1,4 +1,4 @@
-<img src="https://github.com/Up2Go/codeclimate-apexmetrics/blob/master/resources/ApexMetricsLogo.png" width="150">
+<img src="https://github.com/Up2Go/codeclimate-apexmetrics/blob/master/resources/ApexMetricsLogo.png">
 
 How To Contribute
 
