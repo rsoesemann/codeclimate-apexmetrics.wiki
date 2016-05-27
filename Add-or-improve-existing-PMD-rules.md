@@ -1,5 +1,3 @@
-### Add or improve existing PMD rules
-
 If you want to add rules that work similarly to the ones we already have you will have to extend PMD itsself.
 Those are the steps you need to do:
 
