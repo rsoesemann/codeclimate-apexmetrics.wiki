@@ -1,4 +1,4 @@
-If you want to add rules that work similarly to the ones we already have you will have to extend PMD itsself.
+If you want to add rules that work similarly to the ones we already have you will have to extend PMD itself.
 Those are the steps you need to do:
 
 #### Setup development environment
