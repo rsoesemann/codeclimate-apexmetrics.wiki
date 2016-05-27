@@ -1,5 +1,11 @@
 # How To Contribute
 
+There is a lot of room for improvement or extension. Depending on what you want to do you eighter need to fork, extend and pull request this repository or the PMD repository.
+
+## Add or improve existing PMD rules
+
+If you want to add rules that work similarly to the ones we already have you will have to extend PMD itsself. Check the PMD README.md to learn how to contribute. 
+
 ## Upgrade PMD version used by the engine 
 
 Contributions made to PMD will not be automatically used by the Code Climate engine. You have to replace the current build of PMD in the engine with new one. Those are the steps you need to do:
