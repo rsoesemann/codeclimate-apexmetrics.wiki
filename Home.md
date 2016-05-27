@@ -4,7 +4,7 @@ There is a lot of room for improvement or extension. Depending on what you want 
 
 ### Add or improve existing PMD rules
 
-If you want to add rules that work similarly to the ones we already have you will have to extend PMD itsself. Check the PMD README.md to learn how to contribute. 
+If you want to add rules that work similarly to the ones we already have you will have to extend PMD itsself. Please check the [PMD Wiki](https://github.com/Up2Go/pmd/wiki) to learn how to contribute. 
 
 ### Upgrade PMD version used by the engine 
 
