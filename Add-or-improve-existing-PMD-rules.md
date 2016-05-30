@@ -21,7 +21,10 @@ Those are the steps you need to do:
 
 #### Build PMD and test your new rule
 
-* TODO
+* Install Maven (`brew install maven` if you are using Homebrew)
+* To build PMD navigate to the root directory of PMD and execute `mvn clean package` [23]
+* After building PMD navigate to `/pmd/pmd-dist/target` and unzip `pmd-bin-5.5.0-SNAPSHOT.zip`
+* Run PMD `pmd-bin-5.5.0-SNAPSHOT/bin/run.sh pmd -d /files/to/analyse -f text -R apex-ruleset`
 
 #### Commit and Pull Request the new rule
 
