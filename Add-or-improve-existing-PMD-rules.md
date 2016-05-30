@@ -4,7 +4,7 @@ Those are the steps you need to do:
 #### Setup development environment
 
 * Install latest Eclipse IDE for Java Developers
-* Fork PMD (https://github.com/pmd/pmd) ![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/Fork.png)
+* Fork PMD (https://github.com/pmd/pmd) [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/Fork.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/Fork.png)
 * Connect your eclipse with master branch of your PMD repo ![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/CloneGitRepo.png) ![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/CloneGitRepo2.png)
 * Import the project as general project ![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/ImportProject.png)
 * Delete the project, uncheck the Delete project contents on disk and copy the project location ![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/DeleteProject.png)
