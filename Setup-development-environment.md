@@ -5,7 +5,7 @@
 3. Connect your eclipse with the master branch of your PMD repo [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/CloneGitRepo.png)] 
 (https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/CloneGitRepo.png) [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/CloneGitRepo2.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/CloneGitRepo2.png)
 
-Step 4 and 5 are the easiest way to get the project location. You can skip theses steps if you got already got the location, Usually it's `/Users/usr/git/pmd`. 
+Step 4 and 5 are the easiest way to get the project location. You can skip theses steps if you got already got the location, it is `/Users/usr/git/pmd` usually. 
 
 4. Import the project as general project     [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/ImportProject.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/ImportProject.png)
 
