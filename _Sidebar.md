@@ -1,6 +1,6 @@
 <img src="https://github.com/Up2Go/codeclimate-apexmetrics/blob/master/resources/ApexMetricsLogo.png">
 
-# [How To Contribute](https://github.com/Up2Go/codeclimate-apexmetrics/wiki)
+### [How To Contribute](https://github.com/Up2Go/codeclimate-apexmetrics/wiki)
 
 [Add or improve existing PMD rules](https://github.com/Up2Go/codeclimate-apexmetrics/wiki/Add-or-improve-existing-PMD-rules)
 * [Setup development environment](https://github.com/Up2Go/codeclimate-apexmetrics/wiki/setup-development-environment)
