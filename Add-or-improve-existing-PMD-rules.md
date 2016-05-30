@@ -18,3 +18,13 @@ Those are the steps you need to do:
 * Add the rule to the according Test class [14]
 * Create a new xml file for the rule with test cases [15]
 * Run your tests to [16,17]
+
+#### Build PMD and test your new rule
+
+* TODO
+
+#### Commit and Pull Request the new rule
+
+* Synchronize your workspace with your repository [18]
+* Compare and check your changes and commit them [19,20]
+* Create a pull request [21,22]
