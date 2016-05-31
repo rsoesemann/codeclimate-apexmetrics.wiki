@@ -1,3 +1,5 @@
+## How To Contribute
+
 There is a lot of room for improvement or extension. Depending on what you want to do you eighter need to fork, extend and pull request this repository or the PMD repository.
 
 ### [Add or improve existing PMD rules](https://github.com/Up2Go/codeclimate-apexmetrics/wiki/Add-or-improve-existing-PMD-rules)
