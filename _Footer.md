@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/ApexMetricsBanner.png)
+[![ApexMetrics](https://github.com/Up2Go/codeclimate-apexmetrics/blob/master/resources/ApexMetricsBanner.png)](https://github.com/Up2Go/codeclimate-apexmetrics)
