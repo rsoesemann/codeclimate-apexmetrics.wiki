@@ -1,6 +1,6 @@
-1. Install [Maven](https://maven.apache.org/) (`brew install maven` if you are using [Homebrew](http://brew.sh/)).
+1. [Install Maven](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) (`brew install maven` if you are using [Homebrew](http://brew.sh/)) in order to execute `mvn` commands in your CLI.
 
-2. To [build PMD](https://github.com/pmd/pmd#how-to-build-pmd) navigate to the root directory of PMD and execute `mvn clean package`. [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/BuildPMD.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/BuildPMD.png)
+2. To [build PMD](https://github.com/pmd/pmd#how-to-build-pmd) navigate with your CLI to the root directory of PMD and execute `mvn clean package`. [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/BuildPMD.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/BuildPMD.png)
 
 3. After building PMD navigate to `/pmd/pmd-dist/target` and unzip `pmd-bin-5.5.0-SNAPSHOT.zip`.
 
