@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/ApexMetricsBanner.png)
