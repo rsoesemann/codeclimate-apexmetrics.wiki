@@ -1,3 +1,5 @@
+> TODO: Don't forget how we suffered working with the Terminal and CLI the first time. Show how good output looks, how a clean build looks like and how to cope with the CLI.
+
 Contributions made to PMD will not be automatically used by the Code Climate engine. You have to replace the current build of PMD in the engine with new one. Those are the steps you need to do:
 
 1. Adjust the [pom.xml](https://github.com/Up2Go/pmd/blob/master/pmd-dist/pom.xml) of PMD to get a lean build of PMD only with the required Jars, we recommend you to use our [pom.xml](https://gist.github.com/Up2Go-DavidRenz/071bc46a4cf62ec5a0def4194c13b308).
