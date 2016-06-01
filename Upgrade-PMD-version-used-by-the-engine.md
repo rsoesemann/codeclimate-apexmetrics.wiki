@@ -10,6 +10,8 @@ Contributions made to PMD will not be automatically used by the Code Climate eng
 
 4. Unzip the generated `pmd-bin-5.5.0-SNAPSHOT.zip` in the `/pmd/pmd-dist/target` directory.
 
+> TODO: Is it really correct that we have 5.5.0 in there. What if PMD is on 5.9?
+
 5. Fork the [Apex Metrics engine](https://github.com/Up2Go/codeclimate-apexmetrics).
 
 6. Replace the content of `/codeclimate-apexmetrics/lib/pmd` with the content of your unzipped `pmd-bin-5.5.0-SNAPSHOT` directory.
