@@ -1,4 +1,4 @@
-To implement a new rule you have to understand the structure of [PMD Maven modules](http://pmd.github.io/pmd-5.4.2/customizing/new-language.html). There are four important directories you will working on. `/pmd-apex/src/main/java` contains the important Java classes, like the parser class, the AST node classes and all rule classes. `/pmd-apex/src/main/resources` contains the rulesets, where all rules are defined and specified. `/pmd-apex/src/test/java` contains all unit test classes and `/pmd-apex/src/test/resources` the test cases defined in XML files.
+To implement a new rule you have to understand the structure of PMD Maven modules. There are four important directories you will working on. `/pmd-apex/src/main/java` contains the important Java classes, like the parser class, the AST node classes and all rule classes. `/pmd-apex/src/main/resources` contains the rulesets, where all rules are defined and specified. `/pmd-apex/src/test/java` contains all unit test classes and `/pmd-apex/src/test/resources` the test cases defined in XML files.
 
 To finally implement you own rule, this are the necessary steps:
 
