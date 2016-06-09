@@ -9,7 +9,7 @@
 
 5. Import the project as general project. [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/ImportProject.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/ImportProject.png)
 
-6. Delete the project, uncheck the Delete project contents on disk and copy the project location. [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/DeleteProject.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/DeleteProject.png)
+6. Delete the project, uncheck the `Delete project contents on disk` and copy the project location. [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/DeleteProject.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/DeleteProject.png)
 
 7. Import them as `Existing Maven Projects` [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/ImportExistingMavenProjects.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/ImportExistingMavenProjects.png) 
 
