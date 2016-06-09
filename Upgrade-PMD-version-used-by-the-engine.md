@@ -1,5 +1,3 @@
-> TODO: Don't forget how we suffered working with the Terminal and CLI the first time. Show how good output looks, how a clean build looks like and how to cope with the CLI.
-
 Contributions made to PMD will not be automatically used by the Code Climate engine. You have to replace the current build of PMD in the engine with new one. Those are the steps you need to do:
 
 1. Adjust the [pom.xml](https://github.com/Up2Go/pmd/blob/master/pmd-dist/pom.xml) of PMD to get a lean build of PMD only with the required Jars, we recommend you to use our [pom.xml](https://gist.github.com/Up2Go-DavidRenz/071bc46a4cf62ec5a0def4194c13b308).
@@ -14,6 +12,4 @@ Contributions made to PMD will not be automatically used by the Code Climate eng
 
 6. Replace the content of `/codeclimate-apexmetrics/lib/pmd` with the content of your unzipped `pmd-bin-*.*.*-SNAPSHOT` directory.
 
-> TODO: How should they test and what should they test for. Why "or pull request". If they want it live on Code Climate they need to pull request. Only we can trigger a CC update. Tell then to explain in detail in their pull request what they did where and why and how they tested it. Without confidence I would not accept any pull request.
-
-7. Test and execute your custome engine locally or pull request you changes.
+7. Test and execute your custom engine locally and pull request you changes. You should provide a detailed description of your changes, why you did them and how you tested it. After we checked and merged your pull request we are able to trigger an update on Code Climate to publish your changes.
