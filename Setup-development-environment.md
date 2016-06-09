@@ -13,6 +13,6 @@
 
 7. Import them as `Existing Maven Projects` [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/ImportExistingMavenProjects.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/ImportExistingMavenProjects.png) 
 
-8. Select all PMD modules and import them. [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/ImportMavenProjects.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/ImportMavenProjects.png) 
+8. Paste the copied project location from step 6 in the `Root Directory` field, select all PMD modules and import them. [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/ImportMavenProjects.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/ImportMavenProjects.png) 
 
 9. Let eclipse install the missing plugins. Sometimes there are some errors and warnings, especially in the pmd-scala module, but that should be fine as long as you didn't get errors during the building process later. [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/ImportMavenProjects2.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/ImportMavenProjects2.png)
