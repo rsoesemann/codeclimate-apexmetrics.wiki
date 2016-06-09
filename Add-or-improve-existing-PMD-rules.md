@@ -5,6 +5,7 @@ A Parser parses the source code into a [abstract syntax tree (AST)](https://en.w
 The [AvoidDeeplyNestedIfStatements rule](https://github.com/Up2Go/pmd/blob/master/pmd-apex/src/main/java/net/sourceforge/pmd/lang/apex/rule/complexity/AvoidDeeplyNestedIfStmtsRule.java) for example checks if there are if-statement nodes with more than one if-statement node above them in the tree. If that is true the rule adds a violation. Currently the Apex-module of PMD offers a few Apex-specific rules, like the [AvoidSoqlInLoops rule](http://pmd.sourceforge.net/snapshot/pmd-apex/rules/apex/performance.html#AvoidSoqlInLoops) and [Java rules](http://pmd.sourceforge.net/pmd-4.3.0/rules/index.html), we liked in general and we were able to port with the information the Apex-parser provides. 
 
 If you want to add rules that work similarly to the ones we already have you will have to extend PMD itself.
+
 Those are the steps you need to do:
 
 1. [Setup development environment](https://github.com/Up2Go/codeclimate-apexmetrics/wiki/setup-development-environment)
