@@ -8,9 +8,7 @@ Contributions made to PMD will not be automatically used by the Code Climate eng
 
 3. To [build PMD](https://github.com/pmd/pmd#how-to-build-pmd) navigate with your CLI to the root directory of PMD and execute `mvn clean package`. [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/BuildPMD.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/BuildPMD.png)
 
-4. Unzip the generated `pmd-bin-5.5.0-SNAPSHOT.zip` in the `/pmd/pmd-dist/target` directory.
-
-> TODO: Is it really correct that we have 5.5.0 in there. What if PMD is on 5.9?
+4. Unzip the generated `pmd-bin-*.*.*-SNAPSHOT.zip` in the `/pmd/pmd-dist/target` directory.
 
 5. Fork the [Apex Metrics engine](https://github.com/Up2Go/codeclimate-apexmetrics).
 
