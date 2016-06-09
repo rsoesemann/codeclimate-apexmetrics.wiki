@@ -12,7 +12,7 @@ Contributions made to PMD will not be automatically used by the Code Climate eng
 
 5. Fork the [Apex Metrics engine](https://github.com/Up2Go/codeclimate-apexmetrics).
 
-6. Replace the content of `/codeclimate-apexmetrics/lib/pmd` with the content of your unzipped `pmd-bin-5.5.0-SNAPSHOT` directory.
+6. Replace the content of `/codeclimate-apexmetrics/lib/pmd` with the content of your unzipped `pmd-bin-*.*.*-SNAPSHOT` directory.
 
 > TODO: How should they test and what should they test for. Why "or pull request". If they want it live on Code Climate they need to pull request. Only we can trigger a CC update. Tell then to explain in detail in their pull request what they did where and why and how they tested it. Without confidence I would not accept any pull request.
 
