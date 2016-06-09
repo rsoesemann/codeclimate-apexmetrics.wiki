@@ -8,7 +8,7 @@ If you want to add rules that work similarly to the ones we already have you wil
 ### [Upgrade PMD version used by the engine](https://github.com/Up2Go/codeclimate-apexmetrics/wiki/Upgrade-PMD-version-used-by-the-engine)
 Contributions made to PMD will not be automatically used by the Code Climate engine. You have to replace the current build of PMD in the engine with new one.
 
-### [Upgrade the Apex parser used engine](https://github.com/Up2Go/codeclimate-apexmetrics/wiki/Upgrade-the-Apex-parser-used-engine)
+### [Upgrade the Apex parser used by the engine](https://github.com/Up2Go/codeclimate-apexmetrics/wiki/Upgrade-the-Apex-parser-used-by-the-engine)
 
 
 ### [Add new engine component](https://github.com/Up2Go/codeclimate-apexmetrics/wiki/Add-new-engine-component)
