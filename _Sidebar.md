@@ -10,6 +10,6 @@
 
 [Upgrade PMD version used by the engine](https://github.com/Up2Go/codeclimate-apexmetrics/wiki/Upgrade-PMD-version-used-by-the-engine)
 
-[Upgrade the Apex parser used by the engine]https://github.com/Up2Go/codeclimate-apexmetrics/wiki/Upgrade-the-Apex-parser-used-by-the-engine
+[Upgrade the Apex parser used by the engine](https://github.com/Up2Go/codeclimate-apexmetrics/wiki/Upgrade-the-Apex-parser-used-by-the-engine)
 
 [Add new engine component](https://github.com/Up2Go/codeclimate-apexmetrics/wiki/Add-new-engine-component)
