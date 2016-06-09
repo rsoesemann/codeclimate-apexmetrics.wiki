@@ -4,4 +4,4 @@
 
 3. After building PMD navigate to `/pmd/pmd-dist/target` and unzip `pmd-bin-*.*.*-SNAPSHOT.zip`.
 
-4. Run PMD `pmd-bin-*.*.*-SNAPSHOT/bin/run.sh pmd -d /files/to/analyse -f text -R apex-ruleset`. More inforamtion about running PMD via command line you can finde [here](http://pmd.sourceforge.net/snapshot/usage/running.html). [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/RunPMD.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/RunPMD.png)
+4. Run PMD `pmd-bin-*.*.*-SNAPSHOT/bin/run.sh pmd -d /files/to/analyse -f text -R apex-ruleset`. More information about running PMD via command line you can finde [here](http://pmd.sourceforge.net/snapshot/usage/running.html). [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/RunPMD.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/RunPMD.png)
