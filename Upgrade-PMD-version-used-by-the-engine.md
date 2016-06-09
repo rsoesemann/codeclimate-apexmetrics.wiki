@@ -6,10 +6,12 @@ Contributions made to PMD will not be automatically used by the Code Climate eng
 
 3. To [build PMD](https://github.com/pmd/pmd#how-to-build-pmd) navigate with your CLI to the root directory of PMD and execute `mvn clean package`. [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/BuildPMD.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/BuildPMD.png)
 
-4. Unzip the generated `pmd-bin-*.*.*-SNAPSHOT.zip` in the `/pmd/pmd-dist/target` directory.
+4. After your build succeeds navigate to `/pmd/pmd-dist/target` directory. [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/BuildSuccess.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/BuildSuccess.png)
 
-5. Fork the [Apex Metrics engine](https://github.com/Up2Go/codeclimate-apexmetrics).
+5. Unzip the generated `pmd-bin-*.*.*-SNAPSHOT.zip`.
 
-6. Replace the content of `/codeclimate-apexmetrics/lib/pmd` with the content of your unzipped `pmd-bin-*.*.*-SNAPSHOT` directory.
+6. Fork the [Apex Metrics engine](https://github.com/Up2Go/codeclimate-apexmetrics).
 
-7. Test and execute your custom engine locally and pull request you changes. You should provide a detailed description of your changes, why you did them and how you tested it. After we checked and merged your pull request we are able to trigger an update on Code Climate to publish your changes.
+7. Replace the content of `/codeclimate-apexmetrics/lib/pmd` with the content of your unzipped `pmd-bin-*.*.*-SNAPSHOT` directory.
+
+8. Test and execute your custom engine locally and pull request you changes. You should provide a detailed description of your changes, why you did them and how you tested it. After we checked and merged your pull request we are able to trigger an update on Code Climate to publish your changes.
