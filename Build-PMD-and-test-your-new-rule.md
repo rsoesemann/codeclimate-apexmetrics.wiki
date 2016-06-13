@@ -6,6 +6,8 @@
 
 4. If the build fails you have to have a deeper look into the debug log to find and fix the root cause. Most of the time a test fails or the toolchains.xml file is invalid.
 
-5. After successfully building PMD navigate to `/pmd/pmd-dist/target` and unzip `pmd-bin-*.*.*-SNAPSHOT.zip`.
+5. After your build succeeds navigate to `/pmd/pmd-dist/target` directory. [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/BuildSuccess.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/BuildSuccess.png)
 
-6. Run PMD `pmd-bin-*.*.*-SNAPSHOT/bin/run.sh pmd -d /files/to/analyse -f text -R apex-ruleset`. More information about running PMD via command line you can finde [here](http://pmd.sourceforge.net/snapshot/usage/running.html). [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/RunPMD.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/RunPMD.png)
+6. Unzip the generated `pmd-bin-*.*.*-SNAPSHOT.zip`.
+
+7. Run PMD `pmd-bin-*.*.*-SNAPSHOT/bin/run.sh pmd -d /files/to/analyse -f text -R apex-ruleset`. More information about running PMD via command line you can finde [here](http://pmd.sourceforge.net/snapshot/usage/running.html). [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/RunPMD.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/RunPMD.png)
