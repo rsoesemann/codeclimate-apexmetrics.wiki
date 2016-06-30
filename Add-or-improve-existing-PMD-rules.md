@@ -17,6 +17,8 @@ Those are the steps you need to do:
 
 4. [Commit and Pull Request the new rule](https://github.com/Up2Go/codeclimate-apexmetrics/wiki/Commit-and-Pull-Request-the-new-rule)
 
+#### Get to know available AST nodes
+
 To understand which AST nodes are recognized by the Parser and can be visited in your rules the PMD RuleDesigner is very helpful as it allows you to paste an Apex class or trigger into a box and see the recognized nodes with some of their attributes. 
 
-More details about the Rule Designer can be found here http://pmd.sourceforge.net/pmd-4.3/howtowritearule.html.
+More details about the Rule Designer can be found in the [PMD documentation section "How to write a PMD rule"](http://pmd.sourceforge.net/pmd-4.3/howtowritearule.html).
