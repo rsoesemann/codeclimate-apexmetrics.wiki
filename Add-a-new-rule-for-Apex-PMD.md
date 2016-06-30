@@ -16,6 +16,6 @@ To finally implement you own rule, this are the necessary steps:
 
 7. Create a new xml file with test cases to verify the integrity of your rule. In our example we created the `AvoidDmlStatementsInLoops.xml`. [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/TestCasesXml.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/TestCasesXml.png)
 
-8. Run the unit tests of the test class you updated in step 5. [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/RunUnitTests.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/RunUnitTests.png) 
+8. Run the unit tests of the test class you updated in step 6. [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/RunUnitTests.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/RunUnitTests.png) 
 
 9. If all tests run successfully you are done. [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/UnitTestResults.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/UnitTestResults.png)
