@@ -12,4 +12,6 @@ Contributions made to [PMD](https://github.com/pmd/pmd) will not be automaticall
 [We are using](https://github.com/pmd/pmd/tree/master/pmd-apex/repo/apex) the parser of the [Force.com IDE](https://github.com/forcedotcom/idecore) to parse Apex source code into [abstract syntax trees](https://en.wikipedia.org/wiki/Abstract_syntax_tree). This Jars are currently snapshots and we need to update them if they release new snapshots.
 
 ### [Add new engine component](https://github.com/Up2Go/codeclimate-apexmetrics/wiki/Add-new-engine-component)
-Beside extending the underlying PMD framework people could also add totally new mechanisms to evaluate code. Code would then not only run through PMD but also through other internal components. Just imagine using the Tooling Api and then reporting back on usused code across class boundaries as [implemented by Salesforce.com MVP Andrew Fawcett](https://andyinthecloud.com/2013/02/02/spring-cleaning-apex-code-with-the-tooling-api/).
+Beside extending the underlying PMD framework people could also add totally new mechanisms to evaluate code. Code would then not only run through PMD but also through other internal components. Ideas for such an extension are:
+* Using the Tooling Api and then reporting back on usused code across class boundaries as [implemented by Salesforce.com MVP Andrew Fawcett](https://andyinthecloud.com/2013/02/02/spring-cleaning-apex-code-with-the-tooling-api/)
+* Integrate PMD CPD (=Copy Paste Detector) into engine (see https://github.com/Up2Go/codeclimate-apexmetrics/issues/29)
