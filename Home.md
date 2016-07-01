@@ -13,5 +13,5 @@ Contributions made to [PMD](https://github.com/pmd/pmd) will not be automaticall
 
 ### [Add new engine component](https://github.com/Up2Go/codeclimate-apexmetrics/wiki/Add-new-engine-component)
 Beside extending the underlying PMD framework people could also add totally new mechanisms to evaluate code. Code would then not only run through PMD but also through other internal components. Ideas for such an extension are:
-* Using the Tooling Api and then reporting back on usused code across class boundaries as [implemented by Salesforce.com MVP Andrew Fawcett](https://andyinthecloud.com/2013/02/02/spring-cleaning-apex-code-with-the-tooling-api/)
+* Using the Tooling Api and then reporting back on unused code across class boundaries as [implemented by Salesforce.com MVP Andrew Fawcett](https://andyinthecloud.com/2013/02/02/spring-cleaning-apex-code-with-the-tooling-api/)
 * Integrate PMD CPD (=Copy Paste Detector) into engine (see https://github.com/Up2Go/codeclimate-apexmetrics/issues/29)
