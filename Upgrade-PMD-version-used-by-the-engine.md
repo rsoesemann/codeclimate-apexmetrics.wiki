@@ -14,8 +14,14 @@ Contributions made to PMD will not be automatically used by the Code Climate eng
 
 7. Unzip the generated `pmd-bin-*.*.*-SNAPSHOT.zip`.
 
-8. Fork the [Apex Metrics engine](https://github.com/Up2Go/codeclimate-apexmetrics).
+8. Fork the [Apex Metrics engine](https://github.com/Up2Go/codeclimate-apexmetrics) and connect the repository to your Eclipse and import it as a general project in Eclipse.
 
 9. Replace the content of `/codeclimate-apexmetrics/lib/pmd` with the content of your unzipped `pmd-bin-*.*.*-SNAPSHOT` directory.
 
-10. Test and execute your custom engine locally and pull request you changes. You should provide a detailed description of your changes, why you did them and how you tested it. After we checked and merged your pull request we are able to trigger an update on Code Climate to publish your changes.
+10. Build and test your custom engine locally. First you need to install [Docker](https://www.docker.com/) and the [Code Climate CLI](https://github.com/codeclimate/codeclimate).
+
+11. Navigate into your `codeclimate-apexmetrics` directory inside your git directory and execute `docker build -codeclimate/codeclimate-apexmetrics` to build your engine. Check if there is a `codeclimate/codeclimate-apexmetrics` image by executing `docker images`.
+
+12. Download the following repositories ([Cumulus](https://github.com/Up2Go/Cumulus), [Milestones-PM](https://github.com/Up2Go/Milestones-PM), [fflib-apex-common](https://github.com/Up2Go/fflib-apex-common), [fflib-apex-mocks](https://github.com/Up2Go/fflib-apex-mocks), [visualforce-table-grid](https://github.com/Up2Go/visualforce-table-grid)) and test your engine by executing `CODECLIMATE_DEBUG=1 codeclimate analyze --dev` inside them. If an error occurs try to understand the root cause and fix it. If the analysis is successful you can go on. 
+
+11. Create a Pull Request to merge your changes. You should provide a detailed description of your changes, why you did them and how you tested it. After we checked and merged your pull request we are able to trigger an update on Code Climate to publish your changes.
