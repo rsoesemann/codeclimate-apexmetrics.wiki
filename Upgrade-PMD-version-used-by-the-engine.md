@@ -2,11 +2,38 @@ Contributions made to PMD will not be automatically used by the Code Climate eng
 
 **Build PMD**
 
-1. Adjust the [pom.xml](https://github.com/Up2Go/pmd/blob/master/pmd-dist/pom.xml) of PMD to get a lean build of PMD only with the required Jars, we recommend you to use our [pom.xml](https://gist.github.com/Up2Go-DavidRenz/071bc46a4cf62ec5a0def4194c13b308).
+1. Download and unpack the desired PMD release to a folder
 
-2. [Install Maven](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) (`brew install maven` if you are using [Homebrew](http://brew.sh/)) in order to execute `mvn` commands in your CLI.
+1. Replace the packaged `pom.xml` with a [lean version which only contains Apex related jars](https://gist.github.com/Up2Go-DavidRenz/071bc46a4cf62ec5a0def4194c13b308).
 
-3. Before you are able to build PMD you have to create a toolchains.xml file. You can find more information about that in the [official PMD README](https://github.com/pmd/pmd#how-to-build-pmd).
+2. [Install Maven](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) in order to execute `mvn` commands in your CLI.
+
+3. Check if you have a valid `${user.home}/.m2/toolchains.xml` containing valid JDK paths. Read the [official PMD README](https://github.com/pmd/pmd#how-to-build-pmd) for more details. Our `toolchains.xml` von MacOSX looks like this:
+
+        <?xml version="1.0" encoding="UTF8"?>
+        <toolchains>
+          <!-- place this file in ${user.home}/.m2/toolchains.xml -->
+          <toolchain>
+            <type>jdk</type>
+            <provides>
+              <version>1.7</version>
+            </provides>
+            <configuration>
+              <jdkHome>/Library/Java/JavaVirtualMachines/jdk1.7.0_75.jdk/Contents/Home</jdkHome>
+            </configuration>
+          </toolchain>
+
+          <toolchain>
+            <type>jdk</type>
+            <provides>
+              <version>1.8</version>
+            </provides>
+            <configuration>
+              <jdkHome>/Library/Java/JavaVirtualMachines/jdk1.8.0_74.jdk/Contents/Home</jdkHome>
+            </configuration>
+          </toolchain>
+        </toolchains>
+
 
 4. To [build PMD](https://github.com/pmd/pmd#how-to-build-pmd) navigate with your CLI to the root directory of PMD and execute `mvn clean package`. [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/BuildPMD.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/BuildPMD.png)
 
