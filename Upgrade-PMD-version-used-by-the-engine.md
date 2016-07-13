@@ -55,7 +55,9 @@ Contributions made to PMD will not be automatically used by the Code Climate eng
 
 **Build and test your custom engine locally**
 
-1. Build and test your custom engine locally. First you need to install [Docker](https://www.docker.com/) and the [Code Climate CLI](https://github.com/codeclimate/codeclimate).
+First you need to install [Docker](https://www.docker.com/) and the [Code Climate CLI](https://github.com/codeclimate/codeclimate).
+
+1. Open Docker Terminal
 
 2. Navigate into your `codeclimate-apexmetrics` directory inside your git directory and execute `docker build -codeclimate/codeclimate-apexmetrics` to build your engine. Check if there is a `codeclimate/codeclimate-apexmetrics` image by executing `docker images`.
 
