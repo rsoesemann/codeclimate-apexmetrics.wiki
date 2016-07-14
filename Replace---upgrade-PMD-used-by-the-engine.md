@@ -4,7 +4,91 @@ The Code Climate engine is a Docker image which basically wraps a custom PMD ver
 
 1. Download and unpack the desired PMD release to a folder
 
-1. Replace the packaged `pom.xml` with a [lean version which only contains Apex related jars](https://gist.github.com/Up2Go-DavidRenz/071bc46a4cf62ec5a0def4194c13b308). This is required to keep the engine's Docker file as small as possible. 
+1. Replace the `/pmd-dist/pom.xml` with this [lean version which only contains Apex related jars](https://github.com/Up2Go/codeclimate-apexmetrics/issues/3#issuecomment-217215633). This is required to keep the engine's Docker file as small as possible. 
+
+        <?xml version="1.0" encoding="UTF-8"?>
+        <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+            <modelVersion>4.0.0</modelVersion>
+            <artifactId>pmd-dist</artifactId>
+            <name>PMD Distribution Packages</name>
+            <packaging>pom</packaging>
+
+            <parent>
+                <groupId>net.sourceforge.pmd</groupId>
+                <artifactId>pmd</artifactId>
+                <version>5.5.1-SNAPSHOT</version>
+            </parent>
+
+            <properties>
+                <config.basedir>${basedir}/../pmd-core</config.basedir>
+            </properties>
+
+            <build>
+                <plugins>
+                    <plugin>
+                        <artifactId>maven-assembly-plugin</artifactId>
+                        <configuration>
+                            <appendAssemblyId>false</appendAssemblyId>
+                            <attach>false</attach>
+                            <archiverConfig>
+                                <defaultDirectoryMode>493</defaultDirectoryMode> <!-- 0755 -->
+                            </archiverConfig>
+                        </configuration>
+                        <executions>
+                            <execution>
+                                <id>build-bin-dist</id>
+                                <phase>package</phase>
+                                <goals>
+                                    <goal>single</goal>
+                                </goals>
+                                <configuration>
+                                    <finalName>pmd-bin-${project.version}</finalName>
+                                    <descriptors>
+                                        <descriptor>src/main/assembly/bin.xml</descriptor>
+                                    </descriptors>
+                                </configuration>
+                            </execution>
+                            <execution>
+                                <id>build-src-dist</id>
+                                <phase>package</phase>
+                                <goals>
+                                    <goal>single</goal>
+                                </goals>
+                                <configuration>
+                                    <finalName>pmd-src-${project.version}</finalName>
+                                    <descriptors>
+                                        <descriptor>src/main/assembly/src.xml</descriptor>
+                                    </descriptors>
+                                </configuration>
+                            </execution>
+                        </executions>
+                    </plugin>
+                </plugins>
+            </build>
+            <dependencies>
+                <dependency>
+                    <groupId>net.sourceforge.pmd</groupId>
+                    <artifactId>pmd-core</artifactId>
+                    <version>${project.version}</version>
+                </dependency>
+            </dependencies>
+
+            <profiles>
+                <profile>
+                    <id>jdk8-modules</id>
+                    <activation>
+                        <jdk>1.8</jdk>
+                    </activation>
+                    <dependencies>
+                        <dependency>
+                            <groupId>net.sourceforge.pmd</groupId>
+                            <artifactId>pmd-apex</artifactId>
+                            <version>${project.version}</version>
+                        </dependency>
+                    </dependencies>
+                </profile>
+            </profiles>
+        </project>
 
 2. [Install Maven](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) in order to execute `mvn` commands in your CLI.
 
