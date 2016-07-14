@@ -4,7 +4,7 @@ Contributions made to PMD will not be automatically used by the Code Climate eng
 
 1. Download and unpack the desired PMD release to a folder
 
-1. Replace the packaged `pom.xml` with a [lean version which only contains Apex related jars](https://gist.github.com/Up2Go-DavidRenz/071bc46a4cf62ec5a0def4194c13b308).
+1. Replace the packaged `pom.xml` with a [lean version which only contains Apex related jars](https://gist.github.com/Up2Go-DavidRenz/071bc46a4cf62ec5a0def4194c13b308). This is required to keep the engine's Docker file as small as possible. 
 
 2. [Install Maven](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) in order to execute `mvn` commands in your CLI.
 
