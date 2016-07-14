@@ -158,7 +158,7 @@ If you get `Cannot connect to the Docker daemon. Is the docker daemon running on
   * [Cumulus](https://github.com/Up2Go/Cumulus)
   * [Milestones-PM](https://github.com/Up2Go/Milestones-PM)
   * [fflib-apex-common](https://github.com/Up2Go/fflib-apex-common)
-  * [fflib-apex-mocks](https://github.com/Up2Go/fflib-apex-mocks), 
+  * [fflib-apex-mocks](https://github.com/Up2Go/fflib-apex-mocks)
   * [visualforce-table-grid](https://github.com/Up2Go/visualforce-table-grid)
 
 5. Run the newly built engine in the root directory of each repository by executing 
