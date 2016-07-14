@@ -141,10 +141,18 @@ The Code Climate engine is a Docker image which basically wraps a custom PMD ver
 
 First you need to install [Docker](https://www.docker.com/) and the [Code Climate CLI](https://github.com/codeclimate/codeclimate).
 
-1. Start Docker deamon (On MacOsX by opening Docker Quickstart Terminal) and check if it is running by executing `docker images`. If you get `Cannot connect to the Docker daemon. Is the docker daemon running on this host?` you need to execute `eval "$(docker-machine env default)"`. [Here is why](http://stackoverflow.com/questions/21871479/docker-cant-connect-to-docker-daemon).
+1. Start Docker deamon (On MacOsX by opening Docker Quickstart Terminal) and check if it is running by executing 
+    docker images 
+If you get `Cannot connect to the Docker daemon. Is the docker daemon running on this host?` you need to execute `eval "$(docker-machine env default)"`. [Here is why](http://stackoverflow.com/questions/21871479/docker-cant-connect-to-docker-daemon).
 
-2. Navigate into your `codeclimate-apexmetrics` directory inside your git directory and execute `docker build -codeclimate/codeclimate-apexmetrics` to build your engine. Check if there is a `codeclimate/codeclimate-apexmetrics` image by executing `docker images`.
+2. Navigate into your `codeclimate-apexmetrics` directory inside your git directory and execute 
+        
+        docker build -t codeclimate/codeclimate-apexmetrics .
 
-3. Download the following repositories ([Cumulus](https://github.com/Up2Go/Cumulus), [Milestones-PM](https://github.com/Up2Go/Milestones-PM), [fflib-apex-common](https://github.com/Up2Go/fflib-apex-common), [fflib-apex-mocks](https://github.com/Up2Go/fflib-apex-mocks), [visualforce-table-grid](https://github.com/Up2Go/visualforce-table-grid)) and test your engine by executing `CODECLIMATE_DEBUG=1 codeclimate analyze --dev` inside them. If an error occurs try to understand the root cause and fix it. If the analysis is successful you can go on. 
+3. Check if there is a `codeclimate/codeclimate-apexmetrics` image by executing 
 
-4. Finally create a Pull Request to merge your changes. You should provide a detailed description of your changes, why you did them and how you tested it. After we checked and merged your pull request we are able to trigger an update on Code Climate to publish your changes.
+        docker images
+
+4. Download the following repositories ([Cumulus](https://github.com/Up2Go/Cumulus), [Milestones-PM](https://github.com/Up2Go/Milestones-PM), [fflib-apex-common](https://github.com/Up2Go/fflib-apex-common), [fflib-apex-mocks](https://github.com/Up2Go/fflib-apex-mocks), [visualforce-table-grid](https://github.com/Up2Go/visualforce-table-grid)) and test your engine by executing `CODECLIMATE_DEBUG=1 codeclimate analyze --dev` inside them. If an error occurs try to understand the root cause and fix it. If the analysis is successful you can go on. 
+
+5. Finally create a Pull Request to merge your changes. You should provide a detailed description of your changes, why you did them and how you tested it. After we checked and merged your pull request we are able to trigger an update on Code Climate to publish your changes.
