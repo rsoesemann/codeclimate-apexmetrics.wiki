@@ -141,15 +141,7 @@ The Code Climate engine is a Docker image which basically wraps a custom PMD ver
 
 First you need to install [Docker](https://www.docker.com/) and the [Code Climate CLI](https://github.com/codeclimate/codeclimate).
 
-1. Start Docker deamon (On MacOsX by opening Docker Quickstart Terminal) and check if it is running by executing `docker images`. If you get .
-
-> Cannot connect to the Docker daemon. Is the docker daemon running on this host?
-
-you need to execute `eval "$(docker-machine env default)"`. [Here is why](http://stackoverflow.com/questions/21871479/docker-cant-connect-to-docker-daemon).
-
-Check if there is a codeclimate/codeclimate-apexmetrics image by executing docker images.
-
-
+1. Start Docker deamon (On MacOsX by opening Docker Quickstart Terminal) and check if it is running by executing `docker images`. If you get `Cannot connect to the Docker daemon. Is the docker daemon running on this host?` you need to execute `eval "$(docker-machine env default)"`. [Here is why](http://stackoverflow.com/questions/21871479/docker-cant-connect-to-docker-daemon).
 
 2. Navigate into your `codeclimate-apexmetrics` directory inside your git directory and execute `docker build -codeclimate/codeclimate-apexmetrics` to build your engine. Check if there is a `codeclimate/codeclimate-apexmetrics` image by executing `docker images`.
 
