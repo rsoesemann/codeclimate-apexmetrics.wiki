@@ -119,10 +119,11 @@ The Code Climate engine is a Docker image which basically wraps a custom PMD ver
         </toolchains>
 
 
-4. To [build PMD](https://github.com/pmd/pmd#how-to-build-pmd) navigate with your CLI to the root directory of PMD and execute `mvn clean package`. [![](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/BuildPMD.png)](https://raw.githubusercontent.com/Up2Go/codeclimate-apexmetrics/master/resources/wiki/BuildPMD.png)
+4. To [build PMD](https://github.com/pmd/pmd#how-to-build-pmd) navigate with your CLI to the root directory of PMD and execute 
+        mvn clean package
+
 
 5. If the build fails you have to have a deeper look into the debug log to find and fix the root cause. Most of the time a test fails or the toolchains.xml file is invalid.
-
 
 
 **Update the PMD version of the engine**
@@ -153,6 +154,17 @@ If you get `Cannot connect to the Docker daemon. Is the docker daemon running on
 
         docker images
 
-4. Download the following repositories ([Cumulus](https://github.com/Up2Go/Cumulus), [Milestones-PM](https://github.com/Up2Go/Milestones-PM), [fflib-apex-common](https://github.com/Up2Go/fflib-apex-common), [fflib-apex-mocks](https://github.com/Up2Go/fflib-apex-mocks), [visualforce-table-grid](https://github.com/Up2Go/visualforce-table-grid)) and test your engine by executing `CODECLIMATE_DEBUG=1 codeclimate analyze --dev` inside them. If an error occurs try to understand the root cause and fix it. If the analysis is successful you can go on. 
+4. Download and unzip the following Open source repositories 
+* [Cumulus](https://github.com/Up2Go/Cumulus)
+* [Milestones-PM](https://github.com/Up2Go/Milestones-PM)
+* [fflib-apex-common](https://github.com/Up2Go/fflib-apex-common)
+* [fflib-apex-mocks](https://github.com/Up2Go/fflib-apex-mocks), 
+* [visualforce-table-grid](https://github.com/Up2Go/visualforce-table-grid)
 
-5. Finally create a Pull Request to merge your changes. You should provide a detailed description of your changes, why you did them and how you tested it. After we checked and merged your pull request we are able to trigger an update on Code Climate to publish your changes.
+5. Run the newly built engine in the root directory of each repository by executing 
+
+       CODECLIMATE_DEBUG=1 codeclimate analyze --dev
+   
+   If an error occurs try to understand the root cause and fix it. If the analysis is successful you can go on. 
+
+6. Commit your changes to your fork and create a Pull Request to merge your changes. You should provide a detailed description of your changes, why you did them and how you tested them. After we checked and merged your pull request we will publish your changes to Code Climate.
