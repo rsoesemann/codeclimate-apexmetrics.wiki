@@ -8,7 +8,7 @@
 * [Build PMD and test your new rule](https://github.com/Up2Go/codeclimate-apexmetrics/wiki/build-pmd-and-test-your-new-rule)
 * [Commit and Pull Request the new rule](https://github.com/Up2Go/codeclimate-apexmetrics/wiki/Commit-and-Pull-Request-the-new-rule)
 
-[Upgrade PMD version used by the engine](https://github.com/Up2Go/codeclimate-apexmetrics/wiki/Upgrade-PMD-version-used-by-the-engine)
+[Replace PMD used by the engine](https://github.com/Up2Go/codeclimate-apexmetrics/wiki/Replace-PMD-used-by-the-engine)
 
 [Upgrade the Apex parser used by the engine](https://github.com/Up2Go/codeclimate-apexmetrics/wiki/Upgrade-the-Apex-parser-used-by-the-engine)
 
