@@ -174,6 +174,14 @@ If you get `Cannot connect to the Docker daemon. Is the docker daemon running on
 
         CODECLIMATE_DEBUG=1 codeclimate analyze --dev
    
-   If an error occurs try to understand the root cause and fix it. If the analysis is successful you can go on. 
+   If the analysis is successful it should show issue output like this. If an error occurs try to understand the root cause and fix it BEFORE you can proceed with the last step!
+      
+      ...
+      83: The method getInit() has an NCSS line count of 61 [apexmetrics]
+
+      == src/classes/TableGridUtils.cls (1 issue) ==
+      53: Avoid long parameter lists [apexmetrics]
+
+      Analysis complete! Found 22 issues.
 
 6. Commit your changes to your fork and create a Pull Request to merge your changes. You should provide a detailed description of your changes, why you did them and how you tested them. After we checked and merged your pull request we will publish your changes to Code Climate.
