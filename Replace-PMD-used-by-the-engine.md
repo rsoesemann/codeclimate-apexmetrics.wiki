@@ -136,6 +136,9 @@ The Code Climate engine is a Docker image which basically wraps a custom PMD ver
 
 4. Replace the content of `/codeclimate-apexmetrics/lib/pmd` with the content of your unzipped `pmd-bin-*.*.*-SNAPSHOT` directory.
 
+5. Make sure that the file `/codeclimate-apexmetrics/lib/pmd/bin/run.sh` is executable. E.g. using Eclipse properties dialog
+
+![runshexecutable](https://cloud.githubusercontent.com/assets/8180281/16835617/ce2758d0-49b9-11e6-8cac-90790e43df64.png)
 
 
 **Build and test your custom engine locally**
