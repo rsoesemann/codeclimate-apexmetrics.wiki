@@ -155,15 +155,15 @@ If you get `Cannot connect to the Docker daemon. Is the docker daemon running on
         docker images
 
 4. Download and unzip the following Open source repositories 
-* [Cumulus](https://github.com/Up2Go/Cumulus)
-* [Milestones-PM](https://github.com/Up2Go/Milestones-PM)
-* [fflib-apex-common](https://github.com/Up2Go/fflib-apex-common)
-* [fflib-apex-mocks](https://github.com/Up2Go/fflib-apex-mocks), 
-* [visualforce-table-grid](https://github.com/Up2Go/visualforce-table-grid)
+  * [Cumulus](https://github.com/Up2Go/Cumulus)
+  * [Milestones-PM](https://github.com/Up2Go/Milestones-PM)
+  * [fflib-apex-common](https://github.com/Up2Go/fflib-apex-common)
+  * [fflib-apex-mocks](https://github.com/Up2Go/fflib-apex-mocks), 
+  * [visualforce-table-grid](https://github.com/Up2Go/visualforce-table-grid)
 
 5. Run the newly built engine in the root directory of each repository by executing 
 
-       CODECLIMATE_DEBUG=1 codeclimate analyze --dev
+        CODECLIMATE_DEBUG=1 codeclimate analyze --dev
    
    If an error occurs try to understand the root cause and fix it. If the analysis is successful you can go on. 
 
