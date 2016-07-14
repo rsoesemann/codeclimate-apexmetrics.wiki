@@ -85,6 +85,12 @@ The Code Climate engine is a Docker image which basically wraps a custom PMD ver
                             <artifactId>pmd-apex</artifactId>
                             <version>${project.version}</version>
                         </dependency>
+                        <dependency>
+                            <groupId>net.sourceforge.pmd</groupId>
+                            <artifactId>pmd-apex</artifactId>
+                            <version>${project.version}</version>
+                            <classifier>apex-jorje-shaded</classifier>
+                        </dependency>
                     </dependencies>
                 </profile>
             </profiles>
