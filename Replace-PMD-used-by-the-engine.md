@@ -146,6 +146,8 @@ The Code Climate engine is a Docker image which basically wraps a custom PMD ver
 
 ![runshexecutable](https://cloud.githubusercontent.com/assets/8180281/16835617/ce2758d0-49b9-11e6-8cac-90790e43df64.png)
 
+Otherwise the engine will later fail to run as described here: https://github.com/Up2Go/codeclimate-apexmetrics/issues/40.
+
 
 **Build and test your custom engine locally**
 
