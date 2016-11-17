@@ -16,7 +16,7 @@ The Code Climate engine is a Docker image which basically wraps a custom PMD ver
             <parent>
                 <groupId>net.sourceforge.pmd</groupId>
                 <artifactId>pmd</artifactId>
-                <version>5.5.1-SNAPSHOT</version>
+                <version>5.5.2-SNAPSHOT</version>
             </parent>
 
             <properties>
