@@ -174,7 +174,7 @@ If you get `Cannot connect to the Docker daemon. Is the docker daemon running on
 
 5. Run the newly built engine in the root directory of each repository by executing 
 
-        CODECLIMATE_DEBUG=1 codeclimate analyze --dev
+        docker run codeclimate/codeclimate analyze --dev
    
    If the analysis is successful it should show issue output like this. If an error occurs try to understand the root cause and fix it BEFORE you can proceed with the last step!
       
