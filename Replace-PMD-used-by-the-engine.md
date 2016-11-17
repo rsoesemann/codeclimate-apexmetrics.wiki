@@ -1,12 +1,8 @@
 The Code Climate engine is a Docker image which basically wraps a custom PMD version. Contributions made to PMD will not be automatically used by the Code Climate engine. You have to locally build a stripped-down (only Apex-relevant jars) version of PMD and add / replace the jars in the engine. 
 
 **Build PMD**
-Delete the old image in docker using command
 
-docker rmi <hash>
 1. Download and unpack the desired PMD release to a folder
-
-copy new rulesset
 
 1. Replace the `/pmd-dist/pom.xml` with this [lean version which only contains Apex related jars](https://github.com/Up2Go/codeclimate-apexmetrics/issues/3#issuecomment-217215633). This is required to keep the engine's Docker file as small as possible. 
 
@@ -161,22 +157,28 @@ First you need to install [Docker](https://www.docker.com/) and the [Code Climat
     docker images 
 If you get `Cannot connect to the Docker daemon. Is the docker daemon running on this host?` you need to execute `eval "$(docker-machine env default)"`. [Here is why](http://stackoverflow.com/questions/21871479/docker-cant-connect-to-docker-daemon).
 
-2. Navigate into your `codeclimate-apexmetrics` directory inside your git directory and execute 
+2. Navigate into your `codeclimate-apexmetrics` 
+
+3. [OPTIONAL] Delete previous versions of the apexmetric engine with
+        
+        docker rmi <Engine Hash>
+
+3. Build the Docker image 
         
         docker build -t codeclimate/codeclimate-apexmetrics .
 
-3. Check if there is a `codeclimate/codeclimate-apexmetrics` image by executing 
+4. Check if there is a `codeclimate/codeclimate-apexmetrics` image
 
         docker images
 
-4. Download and unzip the following Open source repositories 
+5. Download and unzip the following Open source repositories 
   * [Cumulus](https://github.com/Up2Go/Cumulus)
   * [Milestones-PM](https://github.com/Up2Go/Milestones-PM)
   * [fflib-apex-common](https://github.com/Up2Go/fflib-apex-common)
   * [fflib-apex-mocks](https://github.com/Up2Go/fflib-apex-mocks)
   * [visualforce-table-grid](https://github.com/Up2Go/visualforce-table-grid)
 
-5. Run the newly built engine in the root directory of each repository by executing 
+6. Run the newly built engine in the root directory of each repository by executing 
 
         docker run codeclimate/codeclimate analyze --dev
    
@@ -190,4 +192,4 @@ If you get `Cannot connect to the Docker daemon. Is the docker daemon running on
         
         Analysis complete! Found 22 issues.
 
-6. Commit your changes to your fork and create a Pull Request to merge your changes. You should provide a detailed description of your changes, why you did them and how you tested them. After we checked and merged your pull request we will publish your changes to Code Climate.
+7. Commit your changes to your fork and create a Pull Request to merge your changes. You should provide a detailed description of your changes, why you did them and how you tested them. After we checked and merged your pull request we will publish your changes to Code Climate.
