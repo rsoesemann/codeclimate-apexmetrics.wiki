@@ -1,8 +1,12 @@
 The Code Climate engine is a Docker image which basically wraps a custom PMD version. Contributions made to PMD will not be automatically used by the Code Climate engine. You have to locally build a stripped-down (only Apex-relevant jars) version of PMD and add / replace the jars in the engine. 
 
 **Build PMD**
+Delete the old image in docker using command
 
+docker rmi <hash>
 1. Download and unpack the desired PMD release to a folder
+
+copy new rulesset
 
 1. Replace the `/pmd-dist/pom.xml` with this [lean version which only contains Apex related jars](https://github.com/Up2Go/codeclimate-apexmetrics/issues/3#issuecomment-217215633). This is required to keep the engine's Docker file as small as possible. 
 
