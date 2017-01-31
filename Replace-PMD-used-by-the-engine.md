@@ -126,7 +126,7 @@ The Code Climate engine is a Docker image which basically wraps a custom PMD ver
 
 
 4. To [build PMD](https://github.com/pmd/pmd#how-to-build-pmd) navigate with your CLI to the root directory of PMD and execute 
-        mvn clean package
+        `mvn clean package`
 
 
 5. If the build fails you have to have a deeper look into the debug log to find and fix the root cause. Most of the time a test fails or the toolchains.xml file is invalid.
