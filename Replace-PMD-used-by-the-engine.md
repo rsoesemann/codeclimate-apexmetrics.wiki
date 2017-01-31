@@ -173,7 +173,8 @@ If you get `Cannot connect to the Docker daemon. Is the docker daemon running on
 
 5. Update the CodeClimate CLI on your machine by executing those commands
 
-        brew update && brew upgrade codeclimate
+        brew update
+        brew upgrade codeclimate
 
 6. Download and unzip the following Open source repositories 
   * [Cumulus](https://github.com/Up2Go/Cumulus)
