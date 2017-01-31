@@ -171,16 +171,20 @@ If you get `Cannot connect to the Docker daemon. Is the docker daemon running on
 
         docker images
 
-5. Download and unzip the following Open source repositories 
+5. Update the CodeClimate CLI on your machine by executing those commands
+
+        brew update && brew upgrade codeclimate
+
+6. Download and unzip the following Open source repositories 
   * [Cumulus](https://github.com/Up2Go/Cumulus)
   * [Milestones-PM](https://github.com/Up2Go/Milestones-PM)
   * [fflib-apex-common](https://github.com/Up2Go/fflib-apex-common)
   * [fflib-apex-mocks](https://github.com/Up2Go/fflib-apex-mocks)
   * [visualforce-table-grid](https://github.com/Up2Go/visualforce-table-grid)
 
-6. Run the newly built engine in the root directory of each repository by executing 
+7. Run the newly built engine in the root directory of each repository by executing 
 
-        docker run codeclimate/codeclimate analyze --dev
+        codeclimate analyze -e apexmetrics
    
    If the analysis is successful it should show issue output like this. If an error occurs try to understand the root cause and fix it BEFORE you can proceed with the last step!
       
@@ -192,4 +196,4 @@ If you get `Cannot connect to the Docker daemon. Is the docker daemon running on
         
         Analysis complete! Found 22 issues.
 
-7. Commit your changes to your fork and create a Pull Request to merge your changes. You should provide a detailed description of your changes, why you did them and how you tested them. After we checked and merged your pull request we will publish your changes to Code Climate.
+8. Commit your changes to your fork and create a Pull Request to merge your changes. You should provide a detailed description of your changes, why you did them and how you tested them. After we checked and merged your pull request we will publish your changes to Code Climate.
