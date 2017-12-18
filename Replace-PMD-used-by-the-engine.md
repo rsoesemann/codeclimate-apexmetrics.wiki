@@ -39,11 +39,11 @@ If you get `Cannot connect to the Docker daemon. Is the docker daemon running on
         brew update
         brew upgrade codeclimate
 
-6. Download and unzip the following Open source repositories 
+6. Download and unzip big open source repos for testing. E.g.:
   * [Cumulus](https://github.com/Up2Go/Cumulus)
-  * [Milestones-PM](https://github.com/Up2Go/Milestones-PM)
-  * [fflib-apex-common](https://github.com/Up2Go/fflib-apex-common)
-  * [fflib-apex-mocks](https://github.com/Up2Go/fflib-apex-mocks)
+  * [Milestones-PM](https://github.com/ForceDotComLabs/Milestones-PM)
+  * [fflib-apex-common](https://github.com/financialforcedev/fflib-apex-common)
+  * [fflib-apex-mocks](https://github.com/financialforcedev/fflib-apex-mocks)
   * [visualforce-table-grid](https://github.com/Up2Go/visualforce-table-grid)
 
 7. Run the newly built engine in the root directory of each repository by executing 
